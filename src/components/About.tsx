@@ -8,7 +8,6 @@ const skills = [
   { label: "REST APIs", icon: "🔗" },
   { label: "SQL", icon: "🗄️" },
   { label: "Git & GitHub", icon: "🐙" },
-  { label: "Next.js", icon: "▲" },
 ];
 
 const containerVariants = {
