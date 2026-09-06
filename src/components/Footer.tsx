@@ -29,7 +29,7 @@ export default function Footer() {
           <a href="mailto:learnerdeepanshu@gmail.com" className="group relative inline-flex items-center justify-center px-10 py-5 font-bold text-black border border-white/20 bg-white rounded-full overflow-hidden transition-transform hover:scale-105 active:scale-95">
             <span className="absolute inset-0 w-full h-full bg-gradient-to-br from-indigo-500 via-purple-500 to-emerald-400 opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out"></span>
             <span className="relative z-10 group-hover:text-white transition-colors duration-300 flex items-center gap-2 text-lg">
-              Let's talk
+              Let&apos;s talk
               <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform duration-300">
                 <line x1="5" y1="19" x2="19" y2="5"></line>
                 <polyline points="10 5 19 5 19 14"></polyline>
