@@ -8,7 +8,6 @@ const skills = [
   { label: "REST APIs", icon: "🔗" },
   { label: "SQL", icon: "🗄️" },
   { label: "Git & GitHub", icon: "🐙" },
-  { label: "Next.js", icon: "▲" },
 ];
 
 const containerVariants = {
@@ -64,9 +63,9 @@ export default function About() {
             </motion.h2>
 
             <motion.p variants={itemVariants} className="text-zinc-300 text-lg leading-relaxed mb-6">
-              Hi, I'm <span className="text-white font-semibold">Deepanshu Singh</span>, a Computer
+              Hi, I&apos;m <span className="text-white font-semibold">Deepanshu Singh</span>, a Computer
               Science undergraduate at{" "}
-              <span className="text-indigo-300">Gurugram University, Gurugram</span>. I'm a
+              <span className="text-indigo-300">Gurugram University, Gurugram</span>. I&apos;m a
               passionate and motivated fresher currently looking for opportunities to kick-start my
               career in the tech industry.
             </motion.p>
@@ -83,7 +82,7 @@ export default function About() {
             <motion.p variants={itemVariants} className="text-zinc-300 text-lg leading-relaxed">
               My goal is to become a proficient{" "}
               <span className="text-white font-semibold">Java Full Stack Developer</span>, capable
-              of building scalable and efficient web applications. I'm always eager to learn, take
+              of building scalable and efficient web applications. I&apos;m always eager to learn, take
               on challenges, and grow as a developer while contributing meaningfully to real-world
               projects.
             </motion.p>
